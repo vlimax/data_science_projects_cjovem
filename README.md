@@ -1,6 +1,6 @@
 # 🚀 Repositório de Estudos: Ciência de Dados
 
-Este repositório consolida todo o material de estudo, atividades e projetos desenvolvidos durante meu curso em Ciência de Dados. O objetivo é documentar minha evolução e servir como portfólio para demonstrar o nível de proficiência de Machine Learning (ML), desde o pré-processamento de dados até a implementação de modelos avançados.
+Este repositório consolida todo o material de estudo desenvolvido durante meu curso em Ciência de Dados. O objetivo é documentar minha evolução e servir como portfólio para demonstrar o nível de proficiência de Machine Learning (ML), desde o pré-processamento de dados até a implementação de modelos avançados.
 
 ---
 
